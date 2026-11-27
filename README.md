@@ -51,6 +51,14 @@ Its authentication functionality includes:
 
 Supabase Edge Functions are also used for server-side processing, including the `smooth-handler` function.
 
+## Screenshots
+
+### Dashboard
+![FlowPilot Dashboard](screenshots/dashboard.png)
+
+### Login Page
+![FlowPilot Login](screenshots/login.png)
+
 ## Live Demo
 
 Explore the deployed application:
